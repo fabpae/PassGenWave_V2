@@ -1,0 +1,6 @@
+dist/
+.vscode/
+.ufbt/
+.sconsign.dblite
+*.fap
+*.elf
